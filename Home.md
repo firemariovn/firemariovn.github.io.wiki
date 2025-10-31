@@ -1,1 +1,1 @@
-Welcome to the firemariovn.github.io wiki!
+Welcome to Wiki of GalaxyAccess Pink Version
