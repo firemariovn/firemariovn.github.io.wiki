@@ -1,1 +1,0 @@
-Đây là wiki của GalaxyAccess Pink Version 
